@@ -1,0 +1,113 @@
+Inquiry Scenario :
+- No Ca Id and Channel Code
+
+Request 
+{
+  "studentId": "01659230031",
+  "caId": "",
+  "channelCode": ""
+}
+
+Response
+{
+    "success": true,
+    "message": "success",
+    "value": {
+        "responCode": "26",
+        "responDescription": "Invalid institution identification code",
+        "studentId": "01659230031",
+        "nama": "",
+        "trxAmount": null,
+        "caId": "",
+        "channelCode": "",
+        "ketItemRow1": null,
+        "itemRow1": "0",
+        "ketItemRow2": null,
+        "itemRow2": "0",
+        "ketItemRow3": null,
+        "itemRow3": "0",
+        "ketItemRow4": null,
+        "itemRow4": "0",
+        "ketItemRow5": null,
+        "itemRow5": "0",
+        "dueDate": null,
+        "areaCode": null,
+        "areaName": null
+    }
+}
+
+
+- Emplid not found
+Request
+{
+  "studentId": "12345678901",
+  "caId": "",
+  "channelCode": ""
+}
+
+Response
+{
+    "success": false,
+    "message": "Student_id bukan berupa emplid",
+    "value": {
+        "responCode": "33",
+        "responDescription": "Invalid customer ID",
+        "studentId": "12345678901",
+        "nama": "",
+        "trxAmount": null,
+        "caId": "",
+        "channelCode": "",
+        "ketItemRow1": null,
+        "itemRow1": "0",
+        "ketItemRow2": null,
+        "itemRow2": "0",
+        "ketItemRow3": null,
+        "itemRow3": "0",
+        "ketItemRow4": null,
+        "itemRow4": "0",
+        "ketItemRow5": null,
+        "itemRow5": "0",
+        "dueDate": null,
+        "areaCode": null,
+        "areaName": null
+    }
+}
+4
+
+- Filtered by beasiswa block
+Request
+{
+  "studentId": "01659230031",
+  "caId": "000014",
+  "channelCode": "5133"
+}
+
+Response
+{
+    "success": true,
+    "message": "success",
+    "value": {
+        "responCode": "55",
+        "responDescription": "Bill not available",
+        "studentId": "01659230031",
+        "nama": "",
+        "trxAmount": null,
+        "caId": "000014",
+        "channelCode": "5133",
+        "ketItemRow1": null,
+        "itemRow1": "0",
+        "ketItemRow2": null,
+        "itemRow2": "0",
+        "ketItemRow3": null,
+        "itemRow3": "0",
+        "ketItemRow4": null,
+        "itemRow4": "0",
+        "ketItemRow5": null,
+        "itemRow5": "0",
+        "dueDate": null,
+        "areaCode": null,
+        "areaName": null
+    }
+}
+
+
